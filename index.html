@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="دعوة زفاف يوسف وملك — الاثنين ١ فبراير ٢٠٢٧ · القاهرة، مصر." />
+  <meta name="theme-color" content="#FAF7F2" />
+  <title>يوسف وملك — ١ فبراير ٢٠٢٧ · القاهرة</title>
+
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+
+  <!-- Editorial Typography: Amiri & Tajawal (Arabic) + Cormorant Garamond & Montserrat (English) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&family=Tajawal:wght@300;400;500;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Modular Stylesheets -->
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/sections.css" />
+  <link rel="stylesheet" href="./css/responsive.css" />
+</head>
+<body class="is-locked">
+
+  <!-- =====================================================================
+       Opening Letterpress Cover Screen (Arabic Default, RTL)
+       ===================================================================== -->
+  <div id="opening-cover" class="cover" role="dialog" aria-modal="true" aria-labelledby="cover-couple-names">
+    <div class="cover-lang">
+      <button type="button" class="lang-toggle" data-action="toggle-lang" data-i18n-aria="langLabel" aria-label="تغيير اللغة">
+        <span data-lang-pill="ar" data-lang-active="true" class="ar-script">عربي</span>
+        <span class="lang-divider" aria-hidden="true">|</span>
+        <span data-lang-pill="en" data-lang-active="false">EN</span>
+      </button>
+    </div>
+
+    <div class="cover-frame cover-card">
+      <!-- Subtle Egyptian corner geometric accents -->
+      <svg class="cover-corner cover-corner--tl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+        <path d="M1 23V1h22" />
+        <path d="M5 17V5h12" opacity="0.5" />
+      </svg>
+      <svg class="cover-corner cover-corner--tr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+        <path d="M1 23V1h22" />
+        <path d="M5 17V5h12" opacity="0.5" />
+      </svg>
+      <svg class="cover-corner cover-corner--bl" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+        <path d="M1 23V1h22" />
+        <path d="M5 17V5h12" opacity="0.5" />
+      </svg>
+      <svg class="cover-corner cover-corner--br" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true">
+        <path d="M1 23V1h22" />
+        <path d="M5 17V5h12" opacity="0.5" />
+      </svg>
+
+      <div id="monogram-seal" class="monogram-seal" aria-hidden="true">ي·م</div>
+
+      <p class="cover-bismillah" data-i18n="coverBismillah">بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+      <span class="cover-eyebrow" data-i18n="coverEyebrow">يسعدنا دعوتكم لحفل زفاف</span>
+
+      <h1 id="cover-couple-names" class="cover-names">
+        يوسف<span class="cover-names-amp">و</span>ملك
+      </h1>
+      <p id="cover-names-secondary" class="cover-names-secondary en-script" lang="en">Youssef &amp; Malak</p>
+
+      <div class="ornament-rule" aria-hidden="true">
+        <svg viewBox="0 0 16 16" fill="currentColor">
+          <path d="M8 0 9.9 6.1 16 8l-6.1 1.9L8 16l-1.9-6.1L0 8l6.1-1.9Z" />
+        </svg>
+      </div>
+
+      <p class="cover-date" data-i18n="coverDate">١ فبراير ٢٠٢٧  ·  القاهرة، مصر</p>
+
+      <div class="cover-actions">
+        <button id="open-invitation-btn" type="button" class="btn btn--primary" data-i18n="coverOpenBtn">
+          افتح الدعوة
+        </button>
+        <span id="cover-hint" class="cover-hint is-hidden">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+            <path d="M9 18V5l12-2v13" />
+            <circle cx="6" cy="18" r="3" />
+            <circle cx="18" cy="16" r="3" />
+          </svg>
+          <span data-i18n="coverHint">يُنصح بتشغيل الصوت · ألف ليلة وليلة</span>
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       Main Website Shell
+       ===================================================================== -->
+  <div class="site-shell">
+
+    <!-- Minimal Frosted Top Navigation -->
+    <header id="site-header" class="site-header">
+      <div class="header-inner">
+        <a id="brand-mark" href="#top" class="brand-mark" aria-label="يوسف وملك">ي<span>و</span>م</a>
+
+        <nav class="nav-links" data-i18n-aria="navLabel" aria-label="التنقل الرئيسي">
+          <a href="#invitation" class="nav-link" data-i18n="navDetails">الدعوة</a>
+          <a href="#schedule" class="nav-link" data-i18n="navSchedule">البرنامج</a>
+          <a href="#venue" class="nav-link" data-i18n="navVenue">المكان</a>
+          <a href="#notes" class="nav-link" data-i18n="navNotes">التفاصيل</a>
+          <a href="#rsvp" class="nav-link" data-i18n="navRsvp">تأكيد الحضور</a>
+        </nav>
+
+        <div class="header-actions">
+          <button
+            id="header-music-btn"
+            type="button"
+            class="icon-btn is-hidden"
+            data-i18n-aria="audioPlayLabel"
+            aria-label="تشغيل الموسيقى"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+              <path d="M9 18V5l12-2v13" />
+              <circle cx="6" cy="18" r="3" />
+              <circle cx="18" cy="16" r="3" />
+            </svg>
+          </button>
+
+          <button type="button" class="lang-toggle" data-action="toggle-lang" data-i18n-aria="langLabel" aria-label="تغيير اللغة">
+            <span data-lang-pill="ar" data-lang-active="true" class="ar-script">عربي</span>
+            <span class="lang-divider" aria-hidden="true">|</span>
+            <span data-lang-pill="en" data-lang-active="false">EN</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+
+      <!-- =================================================================
+           Hero Section
+           ================================================================= -->
+      <section id="top" class="hero">
+        <img
+          src="./assets/images/jasmine-botanical.jpg"
+          alt=""
+          aria-hidden="true"
+          class="hero-botanical"
+          loading="eager"
+        />
+        <img
+          src="./assets/images/jasmine-botanical.jpg"
+          alt=""
+          aria-hidden="true"
+          class="hero-botanical hero-botanical--right"
+          loading="eager"
+        />
+
+        <div class="hero-inner">
+          <div class="reveal">
+            <p class="hero-verse" data-i18n="heroVerseAr">
+              وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا
+            </p>
+            <p class="hero-verse-translation" data-i18n="heroVerseEn">
+              وَبِالمَوَدَّةِ وَالرَّحْمَةِ نَبْدَأُ حَيَاتَنَا مَعًا
+            </p>
+          </div>
+
+          <div class="hero-lockup reveal reveal-delay-1">
+            <span class="eyebrow hero-eyebrow" data-i18n="heroEyebrow">بمشاركة العائلتين الكريمتين</span>
+            <h2 id="hero-couple-names" class="display-name">
+              يوسف
+              <span class="amp">و</span>
+              ملك
+            </h2>
+            <p id="hero-names-secondary" class="display-name-secondary en-script" lang="en">Youssef &amp; Malak</p>
+
+            <div class="hero-date-band">
+              <span data-i18n="heroDateFull">الاثنين ١ فبراير ٢٠٢٧</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span data-i18n="heroTimeFull">٧:٠٠ مساءً بتوقيت القاهرة</span>
+              <span class="sep" aria-hidden="true">·</span>
+              <span data-i18n="heroCity">القاهرة، مصر</span>
+            </div>
+
+            <div class="hero-cta-row">
+              <a href="#rsvp" class="btn btn--primary" data-i18n="heroRsvpBtn">تأكيد الحضور</a>
+              <a href="#venue" class="btn btn--outline" data-i18n="heroDetailsBtn">تفاصيل الحفل</a>
+            </div>
+          </div>
+
+          <a href="#invitation" class="scroll-cue reveal reveal-delay-2">
+            <span data-i18n="scrollCue">اكتشف المزيد</span>
+            <span class="scroll-cue-line" aria-hidden="true"></span>
+          </a>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Formal Invitation Card
+           ================================================================= -->
+      <section id="invitation" class="invitation-section">
+        <div class="container container--narrow">
+          <div class="paper-card reveal">
+            <span class="eyebrow" data-i18n="inviteEyebrow">دعوة خاصة</span>
+            <h2 class="section-title" style="margin-top: 0.75rem;" data-i18n="inviteTitle">
+              ليلة قاهرية دافئة تبقى في الذاكرة
+            </h2>
+
+            <div class="ornament-rule" style="margin-top: 1.5rem;" aria-hidden="true">
+              <svg viewBox="0 0 16 16" fill="currentColor">
+                <path d="M8 0 9.9 6.1 16 8l-6.1 1.9L8 16l-1.9-6.1L0 8l6.1-1.9Z" />
+              </svg>
+            </div>
+
+            <p class="invitation-body" data-i18n="inviteBody">
+              بقلوبٍ يملؤها الامتنان والفرح، نتشرف بدعوتكم لمشاركتنا أسعد لحظات حياتنا وبداية رحلتنا معًا، في أمسية شتوية راقية تزينها الشموع والموسيقى الشرقية تحت سماء القاهرة.
+            </p>
+
+            <p class="invitation-signature" data-i18n="inviteSignature">مع كل الحب، يوسف وملك</p>
+            <p class="invitation-families" data-i18n="inviteFamilies">عائلتا يوسف وملك · القاهرة</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Countdown Interlude (Obsidian Espresso Band)
+           ================================================================= -->
+      <section id="countdown" class="countdown-section" aria-labelledby="countdown-heading">
+        <div class="container container--mid">
+          <div class="reveal">
+            <span class="eyebrow" data-i18n="countdownEyebrow">العد التنازلي</span>
+            <h2 id="countdown-heading" class="section-title" data-i18n="countdownTitle">
+              موعد لقائنا في ليلة العمر
+            </h2>
+            <p class="countdown-meta" data-i18n="countdownMeta">
+              الاثنين ١ فبراير ٢٠٢٧ · السابعة مساءً بتوقيت القاهرة
+            </p>
+          </div>
+
+          <div id="countdown-grid" class="countdown-grid reveal reveal-delay-1" role="timer" aria-live="off">
+            <div class="countdown-item">
+              <span id="cd-days" class="countdown-value">00</span>
+              <span class="countdown-label" data-i18n="countdownDays">يوم</span>
+            </div>
+            <div class="countdown-item">
+              <span id="cd-hours" class="countdown-value">00</span>
+              <span class="countdown-label" data-i18n="countdownHours">ساعة</span>
+            </div>
+            <div class="countdown-item">
+              <span id="cd-minutes" class="countdown-value">00</span>
+              <span class="countdown-label" data-i18n="countdownMinutes">دقيقة</span>
+            </div>
+            <div class="countdown-item">
+              <span id="cd-seconds" class="countdown-value">00</span>
+              <span class="countdown-label" data-i18n="countdownSeconds">ثانية</span>
+            </div>
+          </div>
+
+          <p id="countdown-complete" class="countdown-complete" data-i18n="countdownDone" hidden>
+            حان وقت الاحتفال — يسعدنا استقبالكم الليلة.
+          </p>
+
+          <div class="reveal reveal-delay-2">
+            <button type="button" class="btn btn--gold" data-action="save-calendar">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="18" rx="2" />
+                <path d="M16 2v4M8 2v4M3 10h18" />
+              </svg>
+              <span data-i18n="saveDateBtn">إضافة إلى التقويم</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Evening Schedule Timeline
+           ================================================================= -->
+      <section id="schedule" class="schedule-section" aria-labelledby="schedule-heading">
+        <div class="container container--mid">
+          <div class="section-header reveal">
+            <span class="eyebrow" data-i18n="scheduleEyebrow">برنامج الأمسية</span>
+            <h2 id="schedule-heading" class="section-title" data-i18n="scheduleTitle">
+              أمسية من الأناقة والطرب
+            </h2>
+            <p class="section-subtitle" data-i18n="scheduleSubtitle">
+              من لحظات الترحيب الأولى على أضواء الفوانيس وحتى سهرة المساء.
+            </p>
+          </div>
+
+          <!-- Populated dynamically by js/i18n.js from js/config.js -->
+          <div id="schedule-list" class="timeline"></div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Venue Section (Cairo Courtyard Illustration + Graceful SVG Fallback)
+           ================================================================= -->
+      <section id="venue" class="venue-section" aria-labelledby="venue-name">
+        <div class="container">
+          <div class="venue-grid">
+            <div class="reveal">
+              <figure class="arch-frame">
+                <div class="arch-frame-inner">
+                  <img
+                    src="./assets/images/cairo-courtyard.jpg"
+                    alt="رسم فني لفناء قاهري تراثي مضاء بالفوانيس النحاسية مع النخيل ونافورة رخامية"
+                    loading="lazy"
+                  />
+                </div>
+              </figure>
+              <p class="venue-caption" data-i18n="venueCaption">رسم فني لفناء تراثي · القاهرة، مصر</p>
+            </div>
+
+            <div class="venue-details reveal reveal-delay-1">
+              <span class="eyebrow" data-i18n="venueEyebrow">مكان الحفل</span>
+              <h2 id="venue-name" class="venue-name">فناء الجناح الملكي</h2>
+              <p id="venue-district" class="venue-city">الزمالك · القاهرة، مصر</p>
+
+              <p class="venue-description" data-i18n="venueDescription">
+                يحتضن فناءٌ هادئ في قلب الزمالك أمسيتنا، حيث تلتقي الأقواس الحجرية بالفوانيس النحاسية الدافئة وأشجار النخيل في أجواء قاهرية راقية.
+              </p>
+
+              <div class="meta-list">
+                <div class="meta-item">
+                  <span class="meta-label" data-i18n="venueDateLabel">التاريخ والوقت</span>
+                  <span id="venue-hours" class="meta-value">الاثنين ١ فبراير ٢٠٢٧ · استقبال الضيوف الساعة ٧:٠٠ مساءً</span>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-label" data-i18n="venueAddressLabel">العنوان</span>
+                  <span id="venue-address" class="meta-value">٢٦ شارع الجزيرة، الزمالك، القاهرة ١١٢١١، مصر</span>
+                </div>
+                <div class="meta-item">
+                  <span class="meta-label" data-i18n="venueParkingLabel">الاستقبال وصفّ السيارات</span>
+                  <span id="venue-valet" class="meta-value">خدمة صفّ السيارات المجانية عند البوابة الرئيسية للحديقة</span>
+                </div>
+              </div>
+
+              <div class="venue-actions">
+                <a
+                  id="venue-maps-link"
+                  href="https://www.google.com/maps/search/?api=1&amp;query=Zamalek+Cairo+Egypt"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn--primary"
+                >
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <path d="M12 21s-7-5.7-7-11a7 7 0 1 1 14 0c0 5.3-7 11-7 11Z" />
+                    <circle cx="12" cy="10" r="2.5" />
+                  </svg>
+                  <span data-i18n="venueMapsBtn">فتح في الخرائط</span>
+                </a>
+
+                <button id="copy-address-btn" type="button" class="btn btn--outline">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                    <rect x="9" y="9" width="13" height="13" rx="2" />
+                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1" />
+                  </svg>
+                  <span data-i18n="venueCopyBtn">نسخ العنوان</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           Dress Code & Guest Notes
+           ================================================================= -->
+      <section id="notes" class="notes-section" aria-labelledby="notes-heading">
+        <div class="container container--mid">
+          <div class="section-header reveal">
+            <span class="eyebrow" data-i18n="notesEyebrow">إرشادات الضيوف</span>
+            <h2 id="notes-heading" class="section-title" data-i18n="notesTitle">
+              إطلالة الحفل وملاحظات مهمة
+            </h2>
+          </div>
+
+          <div class="notes-grid">
+            <article class="note-card reveal">
+              <span class="eyebrow" data-i18n="attireEyebrow">إطلالة الحفل</span>
+              <h3 class="note-card-title" data-i18n="attireTitle">رسمي أنيق (Black Tie Optional)</h3>
+              <p data-i18n="attireBody">
+                نرحّب بفساتين السهرة الراقية والبدلات الكلاسيكية الداكنة. كما نشارككم لوحة ألوان هادئة مستوحاة من روح الأمسية.
+              </p>
+              <div id="palette-row" class="palette-row"></div>
+            </article>
+
+            <article class="note-card reveal reveal-delay-1">
+              <span class="eyebrow" data-i18n="goodEyebrow">معلومات تهمكم</span>
+              <h3 class="note-card-title" data-i18n="goodTitle">تفاصيل الأمسية</h3>
+              <ul id="guest-notes-list" class="note-list"></ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =================================================================
+           RSVP Section
+           ================================================================= -->
+      <section id="rsvp" class="rsvp-section" aria-labelledby="rsvp-heading">
+        <div class="container">
+          <div class="rsvp-card reveal">
+            <div class="rsvp-header">
+              <span class="eyebrow" data-i18n="rsvpEyebrow">تكرّم بالرد</span>
+              <h2 id="rsvp-heading" class="section-title" data-i18n="rsvpTitle">تأكيد الحضور</h2>
+              <p class="rsvp-deadline" data-i18n="rsvpDeadline">
+                نرجو تأكيد حضوركم في موعد أقصاه ١٥ يناير ٢٠٢٧.
+              </p>
+            </div>
+
+            <form id="rsvp-form" class="rsvp-form" novalidate>
+              <!-- Attendance Radio Cards -->
+              <div id="field-attendance" class="form-field">
+                <div class="attendance-group" role="radiogroup" data-i18n-aria="rsvpAttendanceGroupLabel" aria-label="حالة الحضور">
+                  <label class="attendance-option">
+                    <input type="radio" name="attendance" value="accept" checked />
+                    <span class="attendance-box">
+                      <span class="attendance-title" data-i18n="rsvpAcceptTitle">بكل سرور، سأحضر</span>
+                      <span class="attendance-sub" data-i18n="rsvpAcceptSub">يسعدني مشاركتكم هذه الليلة الجميلة</span>
+                    </span>
+                  </label>
+
+                  <label class="attendance-option">
+                    <input type="radio" name="attendance" value="decline" />
+                    <span class="attendance-box">
+                      <span class="attendance-title" data-i18n="rsvpDeclineTitle">أعتذر عن الحضور</span>
+                      <span class="attendance-sub" data-i18n="rsvpDeclineSub">أرسل لكم أطيب التمنيات من القلب</span>
+                    </span>
+                  </label>
+                </div>
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+
+              <!-- Name & Contact -->
+              <div class="form-row form-row--two">
+                <div id="field-name" class="form-field">
+                  <label for="rsvp-name" class="form-label" data-i18n="labelName">الاسم الكامل</label>
+                  <input
+                    id="rsvp-name"
+                    name="name"
+                    type="text"
+                    class="form-input"
+                    autocomplete="name"
+                    required
+                    data-i18n-placeholder="placeholderName"
+                    placeholder="مثال: كريم منصور"
+                  />
+                  <span class="form-error" aria-live="polite"></span>
+                </div>
+
+                <div id="field-contact" class="form-field">
+                  <label for="rsvp-contact" class="form-label" data-i18n="labelContact">البريد الإلكتروني أو رقم الواتساب</label>
+                  <input
+                    id="rsvp-contact"
+                    name="contact"
+                    type="text"
+                    class="form-input"
+                    autocomplete="email"
+                    required
+                    data-i18n-placeholder="placeholderContact"
+                    placeholder="مثال: 0100 000 0000 أو name@email.com"
+                  />
+                  <span class="form-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <!-- Conditional Guest Details (visible when attending) -->
+              <div id="attending-details" class="attending-details">
+                <div id="field-guests" class="form-field">
+                  <label for="rsvp-guests" class="form-label" data-i18n="labelGuests">عدد الضيوف</label>
+                  <select id="rsvp-guests" name="guests" class="form-select">
+                    <option value="1" data-i18n="guestsOne">ضيف واحد</option>
+                    <option value="2" data-i18n="guestsTwo">ضيفان</option>
+                    <option value="3" data-i18n="guestsThree">٣ ضيوف</option>
+                    <option value="4" data-i18n="guestsFour">٤ ضيوف</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <span class="form-label" data-i18n="labelDietary">التفضيلات الغذائية</span>
+                  <div class="chip-group" role="radiogroup" data-i18n-aria="rsvpDietaryGroupLabel" aria-label="التفضيلات الغذائية">
+                    <label class="chip-option">
+                      <input type="radio" name="dietary" value="standard" checked />
+                      <span class="chip-label" data-i18n="dietStandard">عادية</span>
+                    </label>
+                    <label class="chip-option">
+                      <input type="radio" name="dietary" value="vegetarian" />
+                      <span class="chip-label" data-i18n="dietVegetarian">نباتي</span>
+                    </label>
+                    <label class="chip-option">
+                      <input type="radio" name="dietary" value="gluten-free" />
+                      <span class="chip-label" data-i18n="dietGlutenFree">خالٍ من الغلوتين</span>
+                    </label>
+                    <label class="chip-option">
+                      <input type="radio" name="dietary" value="seafood" />
+                      <span class="chip-label" data-i18n="dietSeafood">مأكولات بحرية</span>
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Message / Song Request -->
+              <div class="form-field">
+                <label for="rsvp-notes" class="form-label" data-i18n="labelNotes">رسالة للعروسين أو أغنية مفضلة (اختياري)</label>
+                <textarea
+                  id="rsvp-notes"
+                  name="notes"
+                  class="form-textarea"
+                  rows="3"
+                  data-i18n-placeholder="placeholderNotes"
+                  placeholder="اكتب أمنيتك ليوسف وملك، أو أغنية تحب سماعها…"
+                ></textarea>
+              </div>
+
+              <div class="rsvp-submit-wrap">
+                <button type="submit" class="btn btn--primary" data-i18n="rsvpSubmitBtn">إرسال الرد</button>
+              </div>
+            </form>
+
+            <!-- Personalized Confirmation View -->
+            <div id="rsvp-confirmation" class="rsvp-confirmation is-hidden" role="status" aria-live="polite">
+              <div class="confirmation-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <path d="M5 13l4 4L19 7" />
+                </svg>
+              </div>
+              <h3 id="confirmation-title" class="confirmation-title"></h3>
+              <p id="confirmation-summary" class="confirmation-summary"></p>
+              <div class="confirmation-actions">
+                <button
+                  id="confirmation-calendar-btn"
+                  type="button"
+                  class="btn btn--primary"
+                  data-action="save-calendar"
+                  data-i18n="saveDateBtn"
+                >
+                  إضافة إلى التقويم
+                </button>
+                <button id="rsvp-edit-btn" type="button" class="btn btn--outline" data-i18n="rsvpEditBtn">
+                  تعديل الرد
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================================================================
+         Footer & Alf Leila Wa Leila Colophon
+         =================================================================== -->
+    <footer class="site-footer">
+      <div class="container container--narrow">
+        <p class="footer-lyric" lang="ar" data-i18n="footerLyricAr">
+          يا حبيبي، الليل وسماه ونجومه وقمره
+        </p>
+        <p class="footer-lyric-en" data-i18n="footerLyricEn">
+          أم كلثوم — ألف ليلة وليلة
+        </p>
+
+        <div class="ornament-rule" aria-hidden="true">
+          <svg viewBox="0 0 16 16" fill="currentColor">
+            <path d="M8 0 9.9 6.1 16 8l-6.1 1.9L8 16l-1.9-6.1L0 8l6.1-1.9Z" />
+          </svg>
+        </div>
+
+        <p id="footer-monogram" class="footer-monogram">ي<span>و</span>م</p>
+        <p class="footer-date" data-i18n="footerDate">١ فبراير ٢٠٢٧  ·  القاهرة، مصر</p>
+
+        <p class="footer-colophon" data-i18n="footerColophon">
+          بكل الحب والامتنان · يوسف وملك · القاهرة، ٢٠٢٧
+        </p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- =====================================================================
+       Minimal Floating Music Button (Hidden automatically if MP3 is missing)
+       ===================================================================== -->
+  <aside
+    id="audio-widget"
+    class="audio-widget is-hidden"
+    data-i18n-aria="audioWidgetLabel"
+    aria-label="مشغل موسيقى الدعوة"
+  >
+    <div id="audio-pill" class="audio-pill">
+      <button id="audio-play-btn" type="button" class="audio-play-btn" aria-label="تشغيل الموسيقى">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M8 5.14v13.72a1 1 0 0 0 1.52.85l10.97-6.86a1 1 0 0 0 0-1.7L9.52 4.29A1 1 0 0 0 8 5.14Z" />
+        </svg>
+      </button>
+
+      <div class="audio-meta">
+        <span id="audio-track-title" class="audio-title">ألف ليلة وليلة</span>
+        <span id="audio-track-artist" class="audio-artist">أم كلثوم</span>
+      </div>
+
+      <span class="audio-bars" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </span>
+    </div>
+  </aside>
+
+  <!-- Subtle Toast Feedback -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Modular Vanilla JavaScript -->
+  <script src="./js/config.js"></script>
+  <script src="./js/i18n.js"></script>
+  <script src="./js/audio.js"></script>
+  <script src="./js/countdown.js"></script>
+  <script src="./js/rsvp.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
